@@ -1,0 +1,122 @@
+/* 响应式设计 */
+@media (max-width: 1200px) {
+    .container {
+        max-width: 992px;
+    }
+}
+
+@media (max-width: 992px) {
+    .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .category-nav {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 10px;
+    }
+    
+    .banner {
+        height: 350px;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .search-bar {
+        width: 40%;
+    }
+    
+    .cart-sidebar {
+        width: 300px;
+    }
+    
+    .banner {
+        height: 300px;
+        font-size: 28px;
+    }
+    
+    .modal-content {
+        width: 95%;
+    }
+    
+    .modal-body {
+        padding: 20px;
+    }
+    
+    .order-header {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .order-header span {
+        margin-bottom: 5px;
+    }
+}
+
+@media (max-width: 576px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .category-nav {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .search-bar {
+        width: 100%;
+        order: 3;
+        margin-top: 10px;
+    }
+    
+    .main-nav {
+        flex-wrap: wrap;
+    }
+    
+    .cart-sidebar {
+        width: 100%;
+    }
+    
+    .banner {
+        height: 200px;
+        font-size: 24px;
+    }
+    
+    .filters {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .filter-group {
+        margin-bottom: 10px;
+    }
+    
+    .user-actions {
+        margin-top: 10px;
+        width: 100%;
+        justify-content: space-around;
+    }
+    
+    .top-nav-content {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .top-nav-links {
+        margin-top: 5px;
+    }
+    
+    .footer-links {
+        flex-wrap: wrap;
+    }
+    
+    .footer-links li {
+        margin: 5px 10px;
+    }
+    
+    .modal-actions {
+        flex-direction: column;
+    }
+}
